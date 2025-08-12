@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://cocom7ju4bnb0"]
+
+[node name="Drop" type="Area2D"]
